@@ -1,5 +1,8 @@
 import java.sql.*;
 
+- name: Build with Gradle
+  run: ./gradlew build
+
 public class VulnExample {
     // ⚠️ INTENTIONALLY VULNERABLE SAMPLE FOR STATIC ANALYSIS TESTING ONLY
     public static void main(String[] args) {
